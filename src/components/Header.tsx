@@ -55,10 +55,12 @@ const Header: React.FC = () => {
             </button>
           ))}
         </nav>
-        {/* Mobile menu could be added here */}
+        
       </div>
     </header>
   );
 };
 
 export default Header;
+
+

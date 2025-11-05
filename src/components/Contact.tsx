@@ -16,6 +16,8 @@ const Contact: React.FC = () => {
           <p className="text-brand-text-light font-sans mb-12 max-w-2xl mx-auto">
             Ready to schedule your moment of tranquility? Contact me via phone, WhatsApp, or email to book your appointment. I look forward to welcoming you to my studio.
           </p>
+
+
           <div className="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-16">
             <div className="flex items-center">
               <ContactIcon>
@@ -51,6 +53,9 @@ const Contact: React.FC = () => {
               </div>
             </div>
           </div>
+
+
+          
         </AnimatedSection>
       </div>
     </section>
